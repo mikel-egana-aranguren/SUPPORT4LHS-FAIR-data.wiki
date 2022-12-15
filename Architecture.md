@@ -7,3 +7,9 @@ Shared folder for groups to leave their data to FAIRify - OneDrive?
 Data transformation for RDF - Look at ehu-lsi-work-notes/_build/html/research/tools.html#data-management-data-production-etl-kgs
 
 Metadata pipeline - Decide on which pipeline to use to add metadata, e.g. forms? Add metadata on my own?
+
+Docker compose:
+* Triple Store
+* FAIR Data Point
+* File server
+* Backup process to UPV/EHU
