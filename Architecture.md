@@ -28,3 +28,5 @@ FAIR maturity implementation
 
 Permanent identifiers: https://w3id.org/
 
+SPARQL endpoint: https://github.com/TriplyDB/YASGUI
+
