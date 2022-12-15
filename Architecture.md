@@ -5,3 +5,5 @@ In order to ensure findability (F4 - Meta(data) are registered or indexed in a s
 Shared folder for groups to leave their data to FAIRify - OneDrive?
 
 Data transformation for RDF - Look at ehu-lsi-work-notes/_build/html/research/tools.html#data-management-data-production-etl-kgs
+
+Metadata pipeline - Decide on which pipeline to use to add metadata, e.g. forms? Add metadata on my own?
