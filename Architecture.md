@@ -18,3 +18,5 @@ File server for non-RDF datasets:
 * https://data.world/ is only SaaS
 * https://ckan.org/ with the RDF extension looks promising
 
+Continuous integration SHACL
+
